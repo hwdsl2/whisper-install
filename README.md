@@ -22,7 +22,7 @@ This script installs and configures a self-hosted [Whisper](https://github.com/o
 
 For a complete deployment with Docker, see [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack), which includes ScribeCrate and other AI services.
 
-> 📘 **The Self-Hosted AI Builder’s Guide** (ebook $0.99) covers Whisper transcription as part of a self-hosted AI stack. [Kindle](https://books2read.com/aiguide?store=amazon) · [paperback](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK) · [Google Play](https://books2read.com/aiguide?store=google)
+> 📘 **The Self-Hosted AI Builder’s Guide** covers Whisper transcription as part of a self-hosted AI stack. **Ebook now $0.99** on [Kindle](https://books2read.com/aiguide?store=amazon) and [Google Play](https://books2read.com/aiguide?store=google) · [Paperback](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 
 ## Requirements
 
